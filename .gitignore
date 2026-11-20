@@ -50,3 +50,4 @@ TODO.md
 *.workspace
 research/
 *.old
+BUGREPORT-*.md
