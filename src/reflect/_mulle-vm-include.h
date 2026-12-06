@@ -15,21 +15,6 @@
 #define _mulle_vm_include_h__
 
 // To remove the following dependency (headers and library) completely:
-//   `mulle-sde dependency remove mulle-core`
-// (Use 7ABF793B-4745-4A94-916B-25B03FA02B4A instead of mulle-core, if there are duplicate entries)
-//
-// You can tweak the following #include with these commands:
-//    remove #include: `mulle-sde dependency mark mulle-core no-header`
-//    rename              : `mulle-sde dependency|library set mulle-core include whatever.h`
-//    reorder             : `mulle-sde dependency move mulle-core <up|down>`
-//    toggle objc         : `mulle-sde dependency mark mulle-core [no-]import`
-//    toggle public       : `mulle-sde dependency mark mulle-core [no-]public`
-//    toggle optional     : `mulle-sde dependency mark mulle-core [no-]require`
-//    remove for platform : `mulle-sde dependency mark mulle-core no-platform-<uname>`
-//        (use `mulle-sourcetree-to-c --unames` to list known values)
-#include <mulle-core/mulle-core.h>   // mulle-core
-
-// To remove the following dependency (headers and library) completely:
 //   `mulle-sde dependency remove mulle-iovec`
 // (Use A6FA4535-6F62-4F81-BD28-A961DA7BB787 instead of mulle-iovec, if there are duplicate entries)
 //

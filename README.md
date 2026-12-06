@@ -329,7 +329,7 @@ This demonstrates efficient sharing of pages between VMs during copy/paste. For 
 
 ## Add
 
-Use [mulle-sde](//github.com/mulle-sde) to add mulle-vm to your project:
+Use [mulle-sde](https://mulle-sde.github.io/) to add mulle-vm to your project:
 
 ``` sh
 mulle-sde add github:mulle-core/mulle-vm
@@ -348,14 +348,14 @@ Add `-isystem src/mulle-core` to your `CFLAGS` and compile all the sources that 
 
 ## Install
 
-Use [mulle-sde](//github.com/mulle-sde) to build and install mulle-vm and all dependencies:
+Use [mulle-sde](https://mulle-sde.github.io/) to build and install mulle-vm and all dependencies:
 
 ``` sh
 mulle-sde install --prefix /usr/local \
    https://github.com/mulle-core/mulle-vm/archive/latest.tar.gz
 ```
 
-### Legacy Installation
+### Manual Installation
 
 #### Requirements
 
@@ -370,7 +370,6 @@ Or if you really want to do it exhaustively:
 
 | Requirements                                 | Description
 |----------------------------------------------|-----------------------
-| [mulle-core](https://github.com/mulle-core/mulle-core)             | 🌋 Amalgamated library of mulle-core + mulle-concurrent + mulle-c
 | [mulle-iovec](https://github.com/mulle-core/mulle-iovec)             | 🧺 cross-platform scatter/gather I/O for files and pipes (readv/writev emulation)
 
 #### Download & Install

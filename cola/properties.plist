@@ -14,14 +14,6 @@
    dependencies =
    (
       {
-         description="🌋 Amalgamated library of mulle-core + mulle-concurrent + mulle-c";
-         domain="github";
-         name="mulle-core";
-         repo="mulle-core";
-         url="https://github.com/mulle-core/mulle-core";
-         user="mulle-core";
-      },
-      {
          description="🧺 cross-platform scatter/gather I/O for files and pipes (readv/writev emulation)";
          domain="github";
          name="mulle-iovec";
