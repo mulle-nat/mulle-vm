@@ -59,7 +59,7 @@ The library is part of the `mulle-core` family. Its direct dependencies are
 - **Freed page cache.** Freed single OS pages are cached for reuse
   (`mulle_vm_set_ospage_cachesize`, default 16 pages) to avoid repeated
   mmap/munmap.
-- **Versioning.** `MULLE__VM_VERSION` (currently 0.7.57) with inline accessor
+- **Versioning.** `MULLE__VM_VERSION` (currently 0.7.58) with inline accessor
   functions.
 
 ## 3. Core API & Data Structures
@@ -82,7 +82,7 @@ separately when used.
 #### Version and defaults
 
 ```c
-#define MULLE__VM_VERSION  ((0UL << 20) | (7 << 8) | 57)
+#define MULLE__VM_VERSION  ((0UL << 20) | (7 << 8) | 58)
 ```
 
 ```c
