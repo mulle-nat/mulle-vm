@@ -2,6 +2,7 @@
 
 
 
+
 * mulle-vm no longer depends on the amalgamated mulle-core library, so builds link against fewer libraries
 * mulle-iovec is now the only external dependency and tracks the latest-0.8 branch
 
